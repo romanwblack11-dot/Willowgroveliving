@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Willow Grove Assisted Living</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- =========================
+       GLOBAL STYLES
+       ========================= -->
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f4f3;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* Navigation bar at top */
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #3e6259;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Generic section styling */
+    section {
+      padding: 70px 20px;
+    }
+
+    /* Hero / introduction section */
+    .hero {
+      background-color: white;
+      text-align: center;
+      padding: 90px 20px;
+    }
+
+    /* Card-style containers */
+    .card {
+      background: white;
+      max-width: 1000px;
+      margin: 0 auto 50px;
+      padding: 35px;
+      border-radius: 10px;
+    }
+
+    h2, h3 {
+      margin-top: 0;
+      color: #2f3e46;
+    }
+
+    /* Layout for feature lists */
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .feature-box {
+      flex: 1;
+      min-width: 250px;
+      background: #edf6f9;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    /* Pricing layout */
+    .pricing {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .price-box {
+      flex: 1;
+      min-width: 260px;
+      background: #fafafa;
+      border-radius: 8px;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .price {
+      font-size: 28px;
+      font-weight: bold;
+      color: #3e6259;
+    }
+
+    /* Button styling */
+    button {
+      background-color: #3e6259;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    footer {
+      background-color: #2f3e46;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .hidden {
+      display: none;
+      color: green;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+     ========================= -->
+<nav>
+  <h1>Willow Grove</h1>
+  <div>
+    <a href="#about">About</a>
+    <a href="#living">Living Options</a>
+    <a href="#features">Features</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- =========================
+     HERO SECTION
+     ========================= -->
+<section class="hero">
+  <h2>Comfortable, Safe, and Independent Living</h2>
+  <p>
+    Willow Grove is an assisted-living community designed for older adults
+    who value independence, dignity, and peace of mind.
+  </p>
+</section>
+
+<!-- =========================
+     ABOUT SECTION
+     ========================= -->
+<section id="about">
+  <div class="card">
+    <h2>Our Community</h2>
+    <p>
+      Willow Grove combines the privacy of individual living with the security
+      of professional care. Residents can choose between private one-story
+      cabin homes or a fully staffed memory care residence for those requiring
+      24-hour support.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+     LIVING OPTIONS
+     ========================= -->
+<section id="living">
+  <div class="card">
+    <h2>Living Options</h2>
+
+    <h3>Independent Living Cabins</h3>
+    <p>
+      Our single-story cabins are designed for seniors who are able to manage
+      daily life independently but appreciate having assistance nearby.
+      Each cabin includes step-free entry, wide doorways, and emergency call systems.
+    </p>
+
+    <h3>Memory Care Residence</h3>
+    <p>
+      The main building provides specialized care for residents with dementia
+      or memory-related conditions. Staffed 24/7, the facility offers structured
+      routines, secure access, and personalized care plans.
+    </p>
+  </div>
+</section>
+
+<!-- =========================
+     FEATURES SECTION
+     ========================= -->
+<section id="features">
+  <div class="card">
+    <h2>Community Features</h2>
+
+    <div class="features">
+      <div class="feature-box">
+        <h3>Walking Paths</h3>
+        <p>
+          A looped, well-lit walking path surrounds the community, allowing
+          residents to safely enjoy daily walks and fresh air.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <h3>Central Garden & Fountain</h3>
+        <p>
+          A landscaped garden with seating areas and a gentle fountain provides
+          a calming space for relaxation and socializing.
+        </p>
+      </div>
+
+      <div class="feature-box">
+        <h3>On-Site Medical Support</h3>
+        <p>
+          Licensed staff are available at all times, with scheduled visits
+          from healthcare professionals as needed.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     PRICING SECTION
+     ========================= -->
+<section id="pricing">
+  <div class="card">
+    <h2>Monthly Pricing</h2>
+
+    <div class="pricing">
+      <div class="price-box">
+        <h3>Independent Cabin</h3>
+        <p class="price">$3,200 / month</p>
+        <p>
+          Includes private cabin, maintenance, emergency monitoring,
+          and access to all community amenities.
+        </p>
+        <button onclick="showMessage('cabinMsg')">Request Info</button>
+        <div id="cabinMsg" class="hidden">Request sent successfully.</div>
+      </div>
+
+      <div class="price-box">
+        <h3>Memory Care Residence</h3>
+        <p class="price">$6,500 / month</p>
+        <p>
+          Includes private or semi-private room, 24-hour care,
+          meals, activities, and medical supervision.
+        </p>
+        <button onclick="showMessage('memoryMsg')">Request Info</button>
+        <div id="memoryMsg" class="hidden">Request sent successfully.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     CONTACT SECTION
+     ========================= -->
+<section id="contact">
+  <div class="card">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> 555-204-8891</p>
+    <p><strong>Email:</strong> info@willowgroveliving.com</p>
+    <p>
+      Tours are available by appointment. Families are encouraged to visit
+      and explore the community in person.
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Willow Grove Assisted Living Community
+</footer>
+
+<!-- =========================
+     JAVASCRIPT
+     ========================= -->
+<script>
+  function showMessage(id) {
+    document.getElementById(id).style.display = "block";
+  }
+</script>
+
+</body>
+</html>
